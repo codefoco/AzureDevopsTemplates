@@ -3,12 +3,12 @@
   - task: UseDotNet@2
     inputs:
       packageType: 'sdk'
-      version: '10.0.404'
+      version: '10.0.405'
 
   - task: UseDotNet@2
     inputs:
       packageType: 'sdk'
-      version: '11.0.100'
+      version: '11.0.101'
       
   # Don't bump to 8 otherwise it will break UWP restore
   
