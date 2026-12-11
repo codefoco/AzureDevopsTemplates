@@ -2,7 +2,7 @@
 steps:
   - task: DockerInstaller@0
     inputs:
-      dockerVersion: '29.9.3'
+      dockerVersion: '29.10.2'
       releaseType: 'stable'
       
   - bash: |
