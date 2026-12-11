@@ -394,10 +394,10 @@ steps:
               sudo installer -pkg ~/xamarin.android-13.2.2.0.pkg -target /'
 
   # Install GitVersion
-  - script: curl -OL https://github.com/GitTools/GitVersion/releases/download/6.8.2/gitversion-osx-x64-6.8.2.tar.gz &&
-            tar -xvf gitversion-osx-x64-6.8.2.tar.gz &&
+  - script: curl -OL https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-osx-x64-7.0.1.tar.gz &&
+            tar -xvf gitversion-osx-x64-7.0.1.tar.gz &&
             mv gitversion /usr/local/bin
-    displayName: 'Install GitVersion 6.8.2'
+    displayName: 'Install GitVersion 7.0.1'
 
   # Print the current version of Xamarin.iOS
   - task: CmdLine@2
@@ -411,12 +411,12 @@ steps:
   # .NET 10 Preview bug. Microsoft put the wrong manifest so installing workloads will install an old version
   - script: | 
             echo { >> 11.0.101.json
-            echo '    "microsoft.net.sdk.macos": "27.2.11039/11.0.100",' >> 11.0.101.json
-            echo '    "microsoft.net.sdk.ios": "27.2.11039/11.0.100",' >> 11.0.101.json
-            echo '    "microsoft.net.sdk.maccatalyst": "27.2.11039/11.0.100",' >> 11.0.101.json
-            echo '    "microsoft.net.sdk.tvos": "27.2.11039/11.0.100",' >> 11.0.101.json
+            echo '    "microsoft.net.sdk.macos": "27.2.11078/11.0.100",' >> 11.0.101.json
+            echo '    "microsoft.net.sdk.ios": "27.2.11078/11.0.100",' >> 11.0.101.json
+            echo '    "microsoft.net.sdk.maccatalyst": "27.2.11078/11.0.100",' >> 11.0.101.json
+            echo '    "microsoft.net.sdk.tvos": "27.2.11078/11.0.100",' >> 11.0.101.json
             echo '    "microsoft.net.sdk.maui": "11.0.0/11.0.100",' >> 11.0.101.json
-            echo '    "microsoft.net.sdk.android": "37.2.31/11.0.100" ' >> 11.0.101.json
+            echo '    "microsoft.net.sdk.android": "37.2.65/11.0.100" ' >> 11.0.101.json
             echo } >> 11.0.101.json
     displayName: 'Create 11.0.101.json'
     
