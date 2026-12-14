@@ -36,6 +36,13 @@ steps:
     jdkArchitectureOption: 'x64'
     jdkSourceOption: 'PreInstalled'
 
+- task: JavaToolInstaller@0
+  displayName: install JDK 21
+  inputs:
+    versionSpec: '21'
+    jdkArchitectureOption: 'x64'
+    jdkSourceOption: 'PreInstalled'
+    
 # Install Xamarin.Android
 - task: CmdLine@2
   displayName: 'Provisioning Xamarin.Android'
